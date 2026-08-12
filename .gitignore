@@ -1,0 +1,12 @@
+# Local environment secrets
+.env
+
+# Node and Next.js build artifacts
+node_modules/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

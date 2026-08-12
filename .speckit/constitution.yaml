@@ -1,0 +1,45 @@
+feature: Feedback
+adoWorkItemId: TBD
+intent: |
+  Establish a constitution for the Feedback project and enforce consistent engineering,
+  testing, and security standards before implementation work.
+scope:
+  - Initialize constitution for a Next.js single-application codebase.
+  - Define baseline coding, testing, and security constraints.
+outOfScope:
+  - Detailed feature-level requirements and user-story decomposition.
+  - Final architecture decisions not yet provided.
+actors:
+  - Developer
+  - Technical Lead
+  - QA Engineer
+constraints:
+  - Use Next.js as the application framework.
+  - Use Jest as the baseline testing framework.
+  - Treat all secrets as environment-managed and never hardcoded in source.
+  - Record unknowns explicitly as open questions.
+nonFunctionalRequirements:
+  - Security: No secrets committed in source control.
+  - Maintainability: Consistent standards documented before implementation.
+  - Testability: Features must be testable through Jest-based tests.
+acceptanceCriteria:
+  - Constitution exists at .speckit/constitution.yaml with required governance fields.
+  - Coding/testing/security constraints are documented and reviewable.
+  - Unknown project details are captured as open questions.
+risks:
+  - Missing architecture and requirements detail may cause rework.
+  - Unclear tracker ownership (ADO vs JIRA) may affect workflow automation.
+assumptions:
+  - Project is a single Next.js application.
+  - Jest is the required baseline test framework.
+  - Azure MCP and Figma MCP will be used for integration steps.
+dependencies:
+  - Azure DevOps MCP connectivity and credentials.
+  - Figma MCP connectivity and credentials.
+  - Confirmed work-tracking source of truth.
+openQuestions:
+  - What is the formal FRD/BRD summary for this project?
+  - What API pattern should be standard (REST, GraphQL, tRPC, other)?
+  - What state-management approach is required?
+  - Which deployment target is authoritative?
+  - Should ADO or JIRA be the system of record for workflow updates?
